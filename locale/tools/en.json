@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Repository graph tools",
+    "description": "Six model-facing tools for RepoMap, references, call hierarchy, outlines, subgraphs and index status."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "仓库图服务",
+    "description": "使用 SCIP 索引或 MoonBit AST 索引工作区，并通过 ctx.repograph 暴露仓库语义图。"
+  }
+}

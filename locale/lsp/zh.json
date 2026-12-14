@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SCIP 语言服务桥接",
+    "description": "可选的 MoonBit LSP 提供者，由 SCIP 位置查询驱动。"
+  }
+}

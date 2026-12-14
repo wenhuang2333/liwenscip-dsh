@@ -1,0 +1,25 @@
+# Dependencies & local caches
+node_modules/
+coverage/
+build/
+dist/
+_build/
+.mooncakes/
+.moon-cache/
+*.tgz
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+.vitest/
+pnpm-lock.yaml
+
+# Local-only engineering, design, review & release docs (never publish to GitHub)
+docs/
+
+# Local-only MoonBit bridge workspace & repo-coupled tests (built artifacts live in runtime/ and lib/)
+kernel/
+moon.work
+scripts/
+tests/
+vitest.config.ts

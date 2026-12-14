@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Repository graph service",
+    "description": "Indexes workspaces from a SCIP index or the MoonBit AST and exposes the repository graph as ctx.repograph."
+  }
+}

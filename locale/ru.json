@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Граф репозитория liwenSCIP",
+    "description": "Семантический граф на основе SCIP, очищенная от шума RepoMap и инкрементальный интеллект кода MoonBit для DeepSeek Harness."
+  }
+}

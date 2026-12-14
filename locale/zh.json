@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "liwenSCIP 仓库语义图",
+    "description": "为 DeepSeek Harness 提供基于 SCIP 的语义图、去噪 RepoMap 与 MoonBit 增量代码智能。"
+  }
+}

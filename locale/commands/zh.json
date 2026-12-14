@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "仓库图命令",
+    "description": "用于 RepoMap、索引状态与手动重建的斜杠命令。"
+  }
+}

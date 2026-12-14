@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "增量索引同步",
+    "description": "在 write、edit、apply_patch 成功后自动重建被编辑文件的索引。"
+  }
+}

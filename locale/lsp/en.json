@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SCIP language server bridge",
+    "description": "Optional MoonBit LSP provider backed by SCIP position queries."
+  }
+}

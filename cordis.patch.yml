@@ -1,0 +1,50 @@
+# liwenscip-dsh bundle patch layer
+# Every component is an independently toggleable, HMR-safe Cordis row.
+- insert:
+    - id: liwenscip-engine
+      name: 'liwenscip-dsh/service'
+      config:
+        backend: auto
+        autoIndexMoonBit: true
+        scipIndexPaths:
+          - index.scip
+          - .liwenscip/index.scip
+        defaultMaxTokens: 4096
+        maxWorkspaces: 8
+        maxIndexedFiles: 2000
+        maxFileBytes: 524288
+        queryTimeoutMs: 15000
+
+    - id: liwenscip-tools
+      name: 'liwenscip-dsh/tools'
+      config:
+        defaultMaxTokens: 4096
+        toolTimeoutMs: 15000
+
+    - id: liwenscip-hooks
+      name: 'liwenscip-dsh/hooks'
+      config:
+        enabled: true
+        debounceMs: 120
+        watchedTools:
+          - write
+          - edit
+          - apply_patch
+
+    - id: liwenscip-commands
+      name: 'liwenscip-dsh/commands'
+      config:
+        defaultBudget: 4096
+
+    - id: liwenscip-prompt
+      name: 'liwenscip-dsh/prompt'
+      config:
+        order: 620
+        injectRuntimeSummary: false
+
+    - id: liwenscip-skill
+      name: 'liwenscip-dsh/skill'
+
+    - id: liwenscip-lsp
+      name: 'liwenscip-dsh/lsp'
+      disabled: true

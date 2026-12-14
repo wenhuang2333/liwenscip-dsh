@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Incremental index sync",
+    "description": "Rebuilds edited files after successful write, edit and apply_patch calls."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Repository graph commands",
+    "description": "Slash commands for RepoMap, index status and manual reindexing."
+  }
+}

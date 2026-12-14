@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Repository graph guidance",
+    "description": "Adds a KV-cache-stable system prompt section describing the graph tools."
+  }
+}
