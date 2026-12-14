@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "title": {
+    "en": "liwenSCIP DSH Plugin Index",
+    "zh": "liwenSCIP DeepSeek Harness 插件索引"
+  },
+  "description": {
+    "en": "Official DeepSeek Harness plugin index for liwenscip-dsh (SCIP semantic graph & denoised PPR RepoMap).",
+    "zh": "liwenscip-dsh 官方 DeepSeek Harness 插件索引（SCIP 语义图与去噪 PPR RepoMap）。"
+  },
+  "metadata": {
+    "categories": {
+      "code-intelligence": {
+        "title": {
+          "en": "Code Intelligence",
+          "zh": "代码智能"
+        }
+      }
+    },
+    "labels": {
+      "scip": {
+        "title": {
+          "en": "SCIP",
+          "zh": "SCIP"
+        }
+      },
+      "repomap": {
+        "title": {
+          "en": "RepoMap",
+          "zh": "仓库地图"
+        }
+      },
+      "moonbit": {
+        "title": {
+          "en": "MoonBit",
+          "zh": "MoonBit"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "liwenscip-dsh",
+      "title": {
+        "en": "liwenSCIP repository graph",
+        "zh": "liwenSCIP 仓库语义图"
+      },
+      "description": {
+        "en": "SCIP-backed repository semantic graph, denoised IDF-PPR RepoMap and incremental MoonBit code intelligence for DeepSeek Harness.",
+        "zh": "为 DeepSeek Harness 提供基于 SCIP 的仓库语义图、IDF-PPR 去噪 RepoMap 与 MoonBit 增量代码智能。"
+      },
+      "icon": "icon.svg",
+      "author": "wenhuang2333",
+      "homepage": "https://github.com/wenhuang2333/liwenscip-dsh#readme",
+      "repository": {
+        "url": "https://github.com/wenhuang2333/liwenscip-dsh"
+      },
+      "metadata": {
+        "category": "code-intelligence",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "deepseek-harness-plugin",
+          "cordis",
+          "scip",
+          "repomap",
+          "pagerank",
+          "moonbit",
+          "code-intelligence"
+        ],
+        "labels": [
+          "scip",
+          "repomap",
+          "moonbit"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797232053,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/wenhuang2333/liwenscip-dsh",
+            "commit": "b3f4ecdf3f7ec6d931e979d93b540fe2a6944679"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
